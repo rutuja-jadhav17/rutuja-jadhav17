@@ -1,43 +1,78 @@
 # Hi, I'm Rutuja Avinash Jadhav 👋
 
-### B.Tech Information Technology Student | Aspiring Software Developer
+### Information Technology Student | Aspiring Software Developer
 
-I'm a B.Tech IT student graduating in 2027, interested in Software Development, Web Technologies, Artificial Intelligence and Computer Vision. I enjoy learning new technologies and building practical projects.
-
-### 🛠️ Technical Skills
-- **Programming:** Python, JavaScript, Java
-- **Web Development:** HTML5, CSS3, React.js
-- **AI & Computer Vision:** OpenCV, MediaPipe, YOLO
-- **Geospatial Tools:** QGIS, SNAP
-- **Tools:** Git, GitHub, VS Code
-
-### 🚀 Featured Projects
-- **AI-Powered Career Recommendation & Skill Gap Analysis System**
-- **Personal Brand Website**
-- **AI-Based Driver Safety Management System**
-
-### 🌱 Currently Learning
-Full-Stack Web Development | React.js | AI & Machine Learning
-
-### 📫 Connect With Me
-- **GitHub:** [rutuja-jadhav17](https://github.com/rutuja-jadhav17)
-- **LinkedIn:** [Add your LinkedIn URL]
-- **Portfolio:** [Add your Website URL]
+I am a Bachelor of Technology (B.Tech) student specializing in Information Technology, graduating in 2027. I am passionate about software development, web technologies, and artificial intelligence. I enjoy exploring new technologies and developing practical projects that solve real-world problems.
 
 ---
-*Always learning, building and growing.*
 
-<!--
-**rutuja-jadhav17/rutuja-jadhav17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 👩‍💻 About Me
 
-Here are some ideas to get you started:
+- 🎓 Pursuing B.Tech in Information Technology.
+- 💻 Interested in Web Development and Software Engineering.
+- 🤖 Exploring Artificial Intelligence and Computer Vision.
+- 🌍 Interested in Geospatial Technologies and Data Analysis.
+- 🌱 Continuously learning and improving my technical skills.
+- 🎯 Focused on building practical projects and gaining industry experience.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Technical Skills
+
+**Programming Languages**
+- Python
+- JavaScript
+- Java
+
+**Web Development**
+- HTML5
+- CSS3
+- React.js
+
+**AI & Computer Vision**
+- OpenCV
+- MediaPipe
+- YOLO
+
+**Geospatial Technologies**
+- QGIS
+- SNAP
+
+**Tools & Platforms**
+- Git
+- GitHub
+- Visual Studio Code
+
+## 🚀 Projects
+
+### 1. AI-Powered Career Recommendation & Skill Gap Analysis System
+A project focused on providing career recommendations and identifying skill gaps to help individuals make informed career decisions.
+
+### 2. Personal Brand Website
+A responsive personal branding website developed to showcase professional information, technical skills, projects, and achievements using modern web technologies.
+
+### 3. AI-Based Driver Safety Management System
+A computer vision-based project focused on detecting driver drowsiness, mobile phone usage, and alcohol-related indicators to support road safety.
+
+## 📚 Currently Learning
+
+- Full-Stack Web Development
+- React.js and Modern JavaScript
+- Software Development Practices
+- Artificial Intelligence and Machine Learning
+
+## 🎯 Areas of Interest
+
+- Software Development
+- Frontend & Full-Stack Development
+- Artificial Intelligence
+- Computer Vision
+- Geospatial Technology
+
+## 🤝 Connect With Me
+
+- **GitHub:** https://github.com/rutuja-jadhav17
+- **LinkedIn:** Add your LinkedIn profile URL here.
+- **Portfolio:** Add your portfolio website URL here.
+
+---
+
+*Thank you for visiting my profile! I am always open to learning, collaborating, and exploring new opportunities.*
