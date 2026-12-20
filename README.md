@@ -44,12 +44,15 @@ I am a Bachelor of Technology (B.Tech) student specializing in Information Techn
 ## 🚀 Projects
 
 ### 1. AI-Powered Career Recommendation & Skill Gap Analysis System
+
 A project focused on providing career recommendations and identifying skill gaps to help individuals make informed career decisions.
 
 ### 2. Personal Brand Website
+
 A responsive personal branding website developed to showcase professional information, technical skills, projects, and achievements using modern web technologies.
 
 ### 3. AI-Based Driver Safety Management System
+
 A computer vision-based project focused on detecting driver drowsiness, mobile phone usage, and alcohol-related indicators to support road safety.
 
 ## 📚 Currently Learning
@@ -61,15 +64,16 @@ A computer vision-based project focused on detecting driver drowsiness, mobile p
 
 ## 🎯 Areas of Interest
 
+- Website Development
 - Software Development
 - Frontend & Full-Stack Development
-- Artificial Intelligence
+- Artificial Intelligence (AI) & Machine Learning
 - Computer Vision
 - Geospatial Technology
 
 ## 🤝 Connect With Me
 
-- **GitHub:** https://github.com/rutuja-jadhav17
+- **GitHub:** [rutuja-jadhav17](https://github.com/rutuja-jadhav17)
 - **LinkedIn:** Add your LinkedIn profile URL here.
 - **Portfolio:** Add your portfolio website URL here.
 
