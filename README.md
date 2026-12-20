@@ -1,4 +1,4 @@
-# Hi, I'm Rutuja Avinash Jadhav 👋
+# Hi, I'm Rutuja Jadhav 👋
 
 ### Information Technology Student | Aspiring Software Developer
 
