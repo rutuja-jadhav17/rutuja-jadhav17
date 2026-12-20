@@ -74,8 +74,7 @@ A computer vision-based project focused on detecting driver drowsiness, mobile p
 ## 🤝 Connect With Me
 
 - **GitHub:** [rutuja-jadhav17](https://github.com/rutuja-jadhav17)
-- **LinkedIn:** Add your LinkedIn profile URL here.
-- **Portfolio:** Add your portfolio website URL here.
+
 
 ---
 
